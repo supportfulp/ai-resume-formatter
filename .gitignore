@@ -216,3 +216,6 @@ api_keys.json
 *.onnx
 models/*.bin
 models/*.safetensors
+
+# Local secrets file (holds GOOGLE_API_KEY)
+/env
